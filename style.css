@@ -45,10 +45,42 @@ nav a{
 main{
     display: flex;
     gap: 20px;
-    padding
-
-
+    padding: 20px;
 }
+
+
+.conteudo {
+    width: 68%;
+}
+
+.lateral {
+    width: 32%;
+}
+
+.galeria {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.galeria img {
+    width: 22%;
+    border: 3px solid green;
+    border-radius: 10px;
+}
+
+section {
+    background-color: #eaf6ee;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+
 
 
 
