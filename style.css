@@ -12,7 +12,7 @@ body{
 
 h1{
     color: green;
-    font_size: 35px;
+    font-size: 35px;
     text-align: center;
 }
 
@@ -42,10 +42,22 @@ nav a{
     margin: 10px;
 }
 
+nav a{ 
+    color: white;
+    font-size: 18px;
+    margin: 10px;
+    text-decoration: none;
+}
+
 main{
     display: flex;
+    flex-wrap: wrap;
     gap: 20px;
-    padding: 20px;
+    padding: 20px 0;
+}
+
+.bloco-tabela {
+    width: 100%;
 }
 
 
@@ -70,14 +82,54 @@ main{
 }
 
 section {
+
     background-color: #eaf6ee;
     padding: 18px;
     margin-bottom: 15px;
     border-radius: 15px;
 }
 
+section {
+    
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
 h2 {
     color: darkgreen;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid darkgreen;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: darkgreen;
+    color: white;
+}
+
+td {
+    background-color: white;
+}
+
+footer {
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 15px 8%; 
+}
+
+footer p {
+    margin: 5px;
 }
 
 
