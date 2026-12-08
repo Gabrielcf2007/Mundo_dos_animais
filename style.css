@@ -1,8 +1,7 @@
 *{
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
-
+    box-sizing: border-box;   
 }
 
 body{
@@ -131,6 +130,34 @@ footer {
 footer p {
     margin: 5px;
 }
+
+header {
+    background-color: #8bd34c;
+    padding: 15px;
+}
+
+.topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.topo img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.titulo {
+    text-align: center;
+.titulo h1 {
+    color: darkgreen;
+    font-size: 36px;
+}
+
+.titulo p {font-size: 20px;}
+
 
 
 
